@@ -6,6 +6,4 @@ I'm Karsh, a data engineer in London. I build data pipelines and the infrastruct
 - **[wiki-stream-lake](https://github.com/KarshVashi/wiki-stream-lake):** a streaming and batch data lake on AWS, fed by the live stream of Wikipedia edits, with four experiments that measure the trade-offs.
 - **[movie-ratings-analytics](https://github.com/KarshVashi/movie-ratings-analytics):** a layered dbt project on Snowflake over the MovieLens 20M dataset, with SCD Type 2 snapshots, incremental models and CI on pull requests. The [dbt docs](https://karshvashi.github.io/movie-ratings-analytics/) are published.
 
-The older repositories here date from 2023 and are not maintained.
-
 **Elsewhere:** [karshvashi.com](https://karshvashi.com) · [LinkedIn](https://www.linkedin.com/in/karshvashi)
