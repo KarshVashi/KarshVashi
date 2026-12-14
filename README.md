@@ -1,25 +1,11 @@
-# Karsh Vashi
+I'm Karsh, a data engineer in London. I build data pipelines and the infrastructure that runs them, and write up how they work at [karshvashi.com](https://karshvashi.com).
 
-**Data Engineer, London.** I build cloud-native data platforms and production pipelines at Curve Analytics, a consumer-insights consultancy working with global brands. I own systems end to end — proof of concept and solution design through implementation, orchestration, deployment and observability.
+**What I'm working on**
 
-Mostly Python and PySpark on AWS and Azure Databricks, with infrastructure as code in Terraform. I have a bias toward building things extensible enough that the next use case doesn't mean rewriting the last one.
+- **[mind-the-data](https://github.com/KarshVashi/mind-the-data):** the data behind the [Tube League Table](https://karshvashi.com/tube/), a weekly ranking of London's rail lines. A Lambda polls TfL's API every minute, dbt on Athena builds Iceberg tables daily, and the rankings are published weekly.
+- **[wiki-stream-lake](https://github.com/KarshVashi/wiki-stream-lake):** a streaming and batch data lake on AWS, fed by the live stream of Wikipedia edits, with four experiments that measure the trade-offs.
+- **[movie-ratings-analytics](https://github.com/KarshVashi/movie-ratings-analytics):** a layered dbt project on Snowflake over the MovieLens 20M dataset, with SCD Type 2 snapshots, incremental models and CI on pull requests. The [dbt docs](https://karshvashi.github.io/movie-ratings-analytics/) are published.
 
-### Selected work
+The older repositories here date from 2023 and are not maintained.
 
-**[movie-ratings-analytics](https://github.com/KarshVashi/movie-ratings-analytics)** — Layered dbt project on Snowflake over the 20M-row MovieLens dataset. Staging → dimensions/facts → marts, with materialisations chosen per model, SCD Type 2 snapshots with hard-delete invalidation, source freshness monitoring, and 106 tests including a custom generic test asserting snapshot validity-window integrity. CI runs `dbt build` on every PR against an isolated per-PR schema; Airflow orchestrates production at per-model task granularity. → [Browse the dbt docs](https://karshvashi.github.io/movie-ratings-analytics/)
-
-**[Spark-Ethereum-Analysis](https://github.com/KarshVashi/Spark-Ethereum-Analysis)** — PySpark jobs over multi-file Ethereum datasets in S3: transaction trends, top contracts and miners, and wash-trading detection. Distributed cleaning, joins and aggregation at scale.
-
-**[twitter-airflow-data-engineering-project](https://github.com/KarshVashi/twitter-airflow-data-engineering-project)** — Scheduled ETL with Airflow DAGs on EC2, extracting via the Twitter API, transforming in Python, landing to S3.
-
-### Stack
-
-`Python` `SQL` `PySpark` `Pandas` · `AWS` `Azure Databricks` `Snowflake` · `dbt` `Airflow` `Step Functions` · `Terraform` `GitHub Actions` `CI/CD`
-
-### Background
-
-MSc Big Data Science, Queen Mary University of London — Distinction
-
----
-
-📍 London, UK · [LinkedIn](https://linkedin.com/in/karshvashi)
+**Elsewhere:** [karshvashi.com](https://karshvashi.com) · [LinkedIn](https://www.linkedin.com/in/karshvashi)
